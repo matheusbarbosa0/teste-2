@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matheusbarbosa0.github.io/teste-2/sitemap.xml
