@@ -15,7 +15,7 @@ Template inicial da disciplina **Administração de Websites** (Curso Técnico e
     └── sobre.html           # Mapa do site e justificativa técnica
 ```
 
-## Como publicar no GitHub Pages (Aula 2)
+## Como publicar !no GitHub Pages (Aula 2)
 
 1. Crie um repositório público no GitHub (ex.: `viva-sua-profissao`).
 2. Envie todos os arquivos mantendo exatamente esta estrutura de pastas.
