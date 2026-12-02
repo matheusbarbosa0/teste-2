@@ -292,3 +292,862 @@ body {
   font-size: 0.85rem;
   color: #94a3b8;
 }
+
+
+
+
+
+
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #071426;
+    color: #ffffff;
+}
+
+
+/* CORES PRINCIPAIS */
+
+:root {
+    --lp-azul-escuro: #071426;
+    --lp-azul: #0d2340;
+    --lp-ciano: #00d9ff;
+    --lp-branco: #ffffff;
+    --lp-cinza: #b8c5d6;
+}
+
+
+/* 1. HEADER */
+
+.lp-header {
+    width: 100%;
+    min-height: 80px;
+    padding: 20px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #091a30;
+    border-bottom: 1px solid #17334f;
+}
+
+.lp-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.lp-logo span {
+    color: var(--lp-ciano);
+    font-size: 25px;
+    font-weight: bold;
+    border: 2px solid var(--lp-ciano);
+    padding: 7px;
+}
+
+.lp-logo h2 {
+    font-size: 18px;
+}
+
+.lp-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.lp-menu a {
+    color: var(--lp-branco);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.lp-menu a:hover {
+    color: var(--lp-ciano);
+}
+
+
+/* 2. HERO - BANNER PRINCIPAL */
+
+.lp-hero {
+    min-height: 550px;
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background-color: var(--lp-azul-escuro);
+}
+
+.lp-hero-texto {
+    flex: 1;
+}
+
+.lp-subtitulo {
+    color: var(--lp-ciano);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.lp-hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.lp-hero h1 span {
+    color: var(--lp-ciano);
+}
+
+.lp-descricao {
+    color: var(--lp-cinza);
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    max-width: 550px;
+}
+
+.lp-botao {
+    display: inline-block;
+    padding: 14px 25px;
+
+    background-color: var(--lp-ciano);
+    color: var(--lp-azul-escuro);
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.lp-botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.lp-hero-imagem {
+    flex: 1;
+    max-width: 500px;
+}
+
+.banner-imagem {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+
+/* CONTAINER GERAL */
+
+.lp-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.lp-titulo {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.lp-texto-central {
+    max-width: 800px;
+    margin: auto;
+
+    color: var(--lp-cinza);
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* APRESENTAÇÃO DO CURSO */
+
+.lp-curso {
+    padding: 90px 8%;
+    background-color: var(--lp-azul);
+    text-align: center;
+}
+
+.lp-curso .lp-subtitulo {
+    margin-bottom: 15px;
+}
+
+
+/* 3. BENEFÍCIOS */
+
+.lp-beneficios {
+    padding: 90px 8%;
+    background-color: var(--lp-azul-escuro);
+    text-align: center;
+}
+
+.lp-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.lp-card {
+    flex: 1;
+    max-width: 330px;
+    padding: 35px 25px;
+
+    background-color: #102945;
+    border: 1px solid #1c4264;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.lp-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--lp-ciano);
+}
+
+.lp-card-icone {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.lp-card h3 {
+    color: var(--lp-ciano);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.lp-card p {
+    color: var(--lp-cinza);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+
+/* 4. MERCADO DE TRABALHO */
+
+.lp-carreira {
+    padding: 90px 8%;
+    background-color: var(--lp-azul);
+    text-align: center;
+}
+
+.lp-carreiras {
+    max-width: 850px;
+    margin: 50px auto 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.lp-carreira-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    padding: 25px;
+    text-align: left;
+
+    background-color: #102945;
+    border-radius: 8px;
+    border-left: 3px solid var(--lp-ciano);
+}
+
+.lp-carreira-item span {
+    color: var(--lp-ciano);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.lp-carreira-item h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.lp-carreira-item p {
+    color: var(--lp-cinza);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* 5. CHAMADA FINAL */
+
+.lp-contato {
+    padding: 100px 8%;
+    text-align: center;
+
+    background-color: #091a30;
+}
+
+.lp-contato h2 {
+    max-width: 750px;
+    margin: 0 auto 20px;
+
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+.lp-contato p {
+    color: var(--lp-cinza);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.lp-botao-final {
+    margin-top: 5px;
+}
+
+
+/* RODAPÉ */
+
+.lp-footer {
+    padding: 35px 8%;
+    text-align: center;
+
+    background-color: #050e1b;
+    border-top: 1px solid #17334f;
+}
+
+.lp-footer h3 {
+    color: var(--lp-ciano);
+    margin-bottom: 12px;
+}
+
+.lp-footer p {
+    color: var(--lp-cinza);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.lp-copyright {
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES E TABLETS */
+
+@media (max-width: 850px) {
+
+    .lp-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .lp-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .lp-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lp-descricao {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .lp-hero-imagem {
+        width: 100%;
+    }
+
+    .lp-cards {
+        flex-wrap: wrap;
+    }
+
+    .lp-card {
+        min-width: 250px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .lp-logo h2 {
+        font-size: 15px;
+    }
+
+    .lp-menu {
+        gap: 12px;
+    }
+
+    .lp-menu a {
+        font-size: 12px;
+    }
+
+    .lp-hero h1 {
+        font-size: 32px;
+    }
+
+    .lp-titulo {
+        font-size: 26px;
+    }
+
+    .lp-carreiras {
+        grid-template-columns: 1fr;
+    }
+
+    .lp-contato h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+
+
+/* SEÇÃO DE DIVULGAÇÃO DO E-BOOK */
+
+.lp-ebook {
+    padding: 90px 8%;
+    background-color: #071426;
+}
+
+.lp-ebook-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+
+/* CONTEÚDO */
+
+.lp-ebook-conteudo {
+    flex: 1;
+}
+
+.lp-ebook-subtitulo {
+    color: #00d9ff;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.lp-ebook-conteudo h2 {
+    font-size: 32px;
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+.lp-ebook-conteudo h2 span {
+    color: #00d9ff;
+}
+
+.lp-ebook-conteudo > p:not(.lp-ebook-subtitulo) {
+    color: #b8c5d6;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* LISTA DE BENEFÍCIOS */
+
+.lp-ebook-lista {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.lp-ebook-lista li {
+    color: #ffffff;
+
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.lp-ebook-lista li::before {
+    content: "✓";
+
+    color: #00d9ff;
+    font-weight: bold;
+
+    margin-right: 10px;
+}
+
+
+/* BOTÃO DE DOWNLOAD */
+
+.lp-ebook-botao {
+    display: inline-block;
+
+    padding: 15px 25px;
+
+    background-color: #00d9ff;
+    color: #071426;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.lp-ebook-botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* CAPA ILUSTRATIVA DO E-BOOK */
+
+.lp-ebook-capa {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lp-ebook-livro {
+    width: 270px;
+    min-height: 350px;
+
+    padding: 30px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    text-align: center;
+
+    background-color: #102945;
+    border-left: 6px solid #00d9ff;
+
+    box-shadow: 12px 12px 0 #030b15;
+
+    transform: rotate(2deg);
+}
+
+.lp-ebook-livro p {
+    color: #00d9ff;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.lp-ebook-livro h3 {
+    color: #ffffff;
+
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.lp-ebook-livro span {
+    color: #b8c5d6;
+
+    font-size: 13px;
+}
+
+.lp-ebook-ilustracao {
+    width: 100px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #00d9ff;
+    border-radius: 8px;
+
+    color: #00d9ff;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.lp-ebook-livro small {
+    color: #00d9ff;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .lp-ebook-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lp-ebook-lista {
+        text-align: left;
+        display: inline-block;
+    }
+
+    .lp-ebook-capa {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* CONFIGURAÇÕES DO BANNER */
+
+.banner-container {
+    width: 100%;
+    min-height: 500px;
+
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    background-color: #071426;
+
+    color: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CONTEÚDO DO BANNER */
+
+.banner-conteudo {
+    flex: 1;
+    max-width: 550px;
+}
+
+.banner-subtitulo {
+    color: #00d9ff;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.banner-titulo {
+    font-size: 45px;
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.banner-titulo span {
+    display: block;
+    color: #00d9ff;
+}
+
+.banner-descricao {
+    color: #b8c5d6;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* BOTÃO */
+
+.banner-botao {
+    display: inline-block;
+
+    padding: 14px 25px;
+
+    background-color: #00d9ff;
+    color: #071426;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.banner-botao:hover {
+    background-color: #ffffff;
+}
+
+
+/* ILUSTRAÇÃO DO NOTEBOOK */
+
+.banner-ilustracao {
+    flex: 1;
+
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.banner-notebook {
+    width: 300px;
+    position: relative;
+    z-index: 2;
+}
+
+.banner-tela {
+    width: 280px;
+    height: 190px;
+
+    margin: auto;
+
+    background-color: #102945;
+
+    border: 5px solid #00d9ff;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-codigo {
+    width: 80%;
+
+    font-family: monospace;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.banner-linha-azul {
+    color: #00d9ff;
+}
+
+.banner-linha-branca {
+    color: #ffffff;
+}
+
+
+/* BASE DO NOTEBOOK */
+
+.banner-base {
+    width: 320px;
+    height: 12px;
+
+    margin-left: -20px;
+
+    background-color: #00d9ff;
+
+    border-radius: 2px 2px 10px 10px;
+}
+
+
+/* DETALHES DECORATIVOS */
+
+.banner-detalhe {
+    position: absolute;
+
+    border: 2px solid #00d9ff;
+    border-radius: 50%;
+
+    opacity: 0.5;
+}
+
+.banner-detalhe-1 {
+    width: 80px;
+    height: 80px;
+
+    top: 20px;
+    right: 30px;
+}
+
+.banner-detalhe-2 {
+    width: 45px;
+    height: 45px;
+
+    bottom: 20px;
+    left: 30px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .banner-container {
+        flex-direction: column;
+        text-align: center;
+
+        padding: 50px 7%;
+    }
+
+    .banner-titulo {
+        font-size: 35px;
+    }
+
+    .banner-ilustracao {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .banner-titulo {
+        font-size: 29px;
+    }
+
+    .banner-notebook {
+        transform: scale(0.85);
+    }
+
+}
