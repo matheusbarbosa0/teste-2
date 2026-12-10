@@ -462,7 +462,23 @@ body {
     margin: 0%;
     padding: 0%;
 }
+.banner-botao {
+    position: static;
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background-color: #00c8e0;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
 
+.banner-botao:hover {
+    background-color: #00b5cc;
+}
 
 /* CONTAINER GERAL */
 
