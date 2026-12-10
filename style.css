@@ -128,6 +128,8 @@ body {
 /* Botões */
 .btn {
   display: inline-block;
+  display: block;
+  margin: 0 auto;
   padding: 11px 20px;
   border-radius: 8px;
   text-decoration: none;
@@ -135,6 +137,7 @@ body {
   font-size: 0.95rem;
   border: none;
   cursor: pointer;
+  width: 350px;
 }
 
 .btn-primario {
@@ -258,17 +261,26 @@ body {
   border-radius: 8px;
 }
 
+
+
+
+
+
+
 /* Formulário simulado da Landing Page */
 .form-simulado {
   display: flex;
   flex-direction: column;
   gap: 10px;
   margin-top: 14px;
+  margin: 0 auto;
+  align-items: center;
 }
 
 .form-simulado label {
   font-weight: bold;
   font-size: 0.9rem;
+  margin: 0 auto;
 }
 
 .form-simulado input {
@@ -276,6 +288,10 @@ body {
   border: 1px solid var(--cor-borda);
   border-radius: 6px;
   font-size: 0.95rem;
+  width: 400px;
+}
+.e-book-escrito{
+     text-align: center;
 }
 
 /* Rodapé */
@@ -291,6 +307,10 @@ body {
   margin-top: 6px;
   font-size: 0.85rem;
   color: #94a3b8;
+}
+.alterar-cor{
+    color: black;
+    margin-bottom: 24px;
 }
 
 
@@ -379,31 +399,16 @@ body {
 }
 
 
+
+
+
+
+
+
+
 /* 2. HERO - BANNER PRINCIPAL */
 
-.lp-hero {
-    min-height: 550px;
-    padding: 70px 8%;
 
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-
-    background-color: var(--lp-azul-escuro);
-}
-
-.lp-hero-texto {
-    flex: 1;
-}
-
-.lp-subtitulo {
-    color: var(--lp-ciano);
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-}
 
 .lp-hero h1 {
     font-size: 43px;
@@ -423,20 +428,6 @@ body {
     max-width: 550px;
 }
 
-.lp-botao {
-    display: inline-block;
-    padding: 14px 25px;
-
-    background-color: var(--lp-ciano);
-    color: var(--lp-azul-escuro);
-
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 5px;
-
-    transition: 0.3s;
-}
-
 .lp-botao:hover {
     background-color: #ffffff;
     transform: translateY(-3px);
@@ -451,6 +442,25 @@ body {
     width: 100%;
     display: block;
     border-radius: 10px;
+}
+.caixa-banner{
+    overflow: hidden;
+    height: 500px;
+    position: relative;
+    width: 100%;
+    margin: 0%;
+    padding: 0%;
+    border: none;
+    background: #061b49;
+}
+.caixa-banner iframe{
+    width: 100%;
+    height: 500px;
+    border: none;
+    overflow: hidden;
+    display: block;
+    margin: 0%;
+    padding: 0%;
 }
 
 

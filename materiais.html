@@ -14,7 +14,7 @@
       <a href="index.html" class="logo">Viva Sua <span>Profissão</span></a>
       <nav aria-label="Menu principal">
         <ul class="menu">
-          <li><a href="../index.html">Início</a></li>
+          <li><a href="index.html">Início</a></li>
           <li><a href="habilidades.html">Habilidades &amp; para o Mercado</a></li>
           <li><a href="materiais.html" class="ativo">Materiais &amp; E-book</a></li>
           <li><a href="sobre.html">Sobre o Projeto</a></li>
@@ -27,7 +27,7 @@
     <section class="cabecalho-pagina">
       <div class="container">
         <h1>Conteúdo Multimídia, Banner &amp; E-book</h1>
-        <p>Espaço destinado às entregas da Aula 6 (Produção de Conteúdo Multimídia) e Aula 9 (Redes Sociais).</p>
+        <p class = alterar-cor>Espaço destinado às entregas da Aula 6 (Produção de Conteúdo Multimídia) e Aula 9 (Redes Sociais).</p>
       </div>
     </section>
 
@@ -35,39 +35,20 @@
     <section class="secao">
       <div class="container">
         <h2>Banner de Divulgação do Portal</h2>
-        <p class="subtitulo">Salvem a imagem na pasta <code>img/</code> (ex.: <code>img/banner.png</code>) e atualizem a tag abaixo.</p>
 
         <div class="caixa-banner">
     <iframe 
         src="banner.html"
         title="Banner de divulgação"
         width="100%"
-        height="450"
-        style="border: none;">
+        height="500"
+        style="border: none;display: block;">
     </iframe>
 </div>
       </div>
     </section>
-
-    <!-- ESBOÇO DE LANDING PAGE + PROPOSTA DE E-BOOK -->
-    <section class="secao secao-cinza">
-      <div class="container">
-        <div class="grid-duas-colunas">
-          <div class="card">
-            <span class="etiqueta">Proposta de E-book Curto</span>
-            <h2>Guia Rápido: Primeiros Passos na Profissão</h2>
-            <p>Para dar os primeiros passos na Engenharia da Computação, comece construindo uma base sólida em lógica de programação, matemática e eletrônica básica antes mesmo de ingressar ou avançar na graduação. O primeiro passo prático é aprender a programar em linguagem C e Python, pois elas ensinam como o código conversa diretamente com a memória do computador e são essenciais para qualquer sistema embarcado. Paralelamente, vale estudar os fundamentos de eletricidade (tensão, corrente e resistência) e lógica digital para entender como os componentes físicos funcionam por dentro.</p>
-            <ul class="lista-simples">
-              <li><strong>Capítulo 1:</strong> Na prática, espere uma rotina de resolução constante de problemas complexos, aprendizado contínuo e muito trabalho em equipe entre diferentes áreas. Diferente da imagem solitária de quem apenas escreve códigos no escuro, o engenheiro da computação passa boa parte do tempo investigando falhas que acontecem na fronteira entre o físico e o digital — como descobrir se um robô parou por um erro de programação, um fio mal conectado ou uma interferência elétrica. É uma carreira dinâmica, onde a tecnologia muda rápido e exige que você leia muitos manuais técnicos, muitas vezes em inglês, para entender como integrar peças novas.</li>
-              <li><strong>Capítulo 2:</strong> Os principais erros de quem começa na Engenharia da Computação envolvem focar apenas na teoria acadêmica, negligenciar a prática em projetos reais e subestimar o inglês técnico e a base matemática. Muitos iniciantes entram no curso achando que vão apenas programar aplicativos ou jogos, mas se assustam com a carga pesada de cálculo, física e eletricidade nos primeiros anos, acabando por decorar fórmulas apenas para passar nas provas sem entender como elas se aplicam na criação de circuitos e sistemas reais.</li>
-              <li><strong>Capítulo 3:</strong> Para começar sem gastar nada, você pode montar seu ambiente de estudos com simuladores virtuais e cursos gratuitos de instituições reconhecidas antes mesmo de comprar qualquer peça física. Como você está dando os primeiros passos, o ideal é combinar ferramentas que rodam direto no navegador com plataformas de ensino estruturadas.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <span class="etiqueta">Esboço de Landing Page</span>
-            <h2>Receba o E-book Gratuitamente</h2>
-            <p>Simulação visual de formulário de captura (site estático — sem envio real ao banco de dados):</p>
+            <h2 class = e-book-escrito>Receba o E-book Gratuitamente</h2>
+            <p class = e-book-escrito>Simulação visual de formulário de captura (site estático — sem envio real ao banco de dados):</p>
             <form class="form-simulado" onsubmit="alert('Exemplo visual de Landing Page! Em um site estático no GitHub Pages não há banco de dados ativo.'); return false;">
               <label for="nome">Seu nome</label>
               <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
