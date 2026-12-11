@@ -437,8 +437,22 @@ body {
     flex: 1;
     max-width: 500px;
 }
-.lp-botao{
+.lp-botao {
     position: static;
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 12px 24px;
+    background-color: #00c8e0;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.volt-botao{
+    position: center;
     display: inline-block;
     margin-top: 25px;
     padding: 12px 24px;
@@ -450,7 +464,6 @@ body {
     cursor: pointer;
     text-decoration: none;
 }
-
 
 
 
