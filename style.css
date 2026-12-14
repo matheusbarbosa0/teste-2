@@ -191,8 +191,8 @@ body {
   color: #cbd5e1;
 }
 
-.secao h2 {
-  font-size: 1.5rem;
+.secao h1 {
+  font-size: 2.0rem;
   margin-bottom: 8px;
   color: var(--cor-primaria-escura);
 }
@@ -414,10 +414,12 @@ body {
     font-size: 43px;
     line-height: 1.2;
     margin-bottom: 20px;
+    text-align: center;
 }
 
 .lp-hero h1 span {
     color: var(--lp-ciano);
+    text-align: center;
 }
 
 .lp-descricao {
@@ -426,6 +428,8 @@ body {
     line-height: 1.7;
     margin-bottom: 30px;
     max-width: 550px;
+    text-align: center;
+    margin: 0 auto 30px;
 }
 
 .lp-botao:hover {
