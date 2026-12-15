@@ -53,7 +53,7 @@
     </section>
             <h2 class = e-book-escrito>Receba o E-book Gratuitamente</h2>
             <p class = e-book-escrito>Simulação visual de formulário de captura (site estático — sem envio real ao banco de dados):</p>
-            <form class="form-simulado" onsubmit="alert('Exemplo visual de Landing Page! Em um site estático no GitHub Pages não há banco de dados ativo.'); return false;">
+            <form id="form-ebook" class="form-simulado" onsubmit="alert('Exemplo visual de Landing Page! Em um site estático no GitHub Pages não há banco de dados ativo.'); return false;">
               <label for="nome">Seu nome</label>
               <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
 
@@ -74,6 +74,29 @@
       <p class="creditos">Desenvolvido pelo individuo: Matheus Barbosa da Silva</p>
     </div>
   </footer>
+
+
+  <script>
+  document.getElementById('form-ebook').addEventListener('submit', () => {
+    gtag('event', 'ebook_download', {
+      file_name: 'ebook-engenharia-computacao',
+      method: 'formulario'
+    });
+  });
+</script>
+
+
+<script>
+  let interagiu = false;
+  function registrarInteracao() {
+    if (interagiu) return;
+    interagiu = true;
+    gtag('event', 'primeira_interacao');
+  }
+  ['click', 'scroll', 'keydown', 'touchstart'].forEach(ev =>
+    window.addEventListener(ev, registrarInteracao, { once: true, passive: true })
+  );
+</script>
 
 </body>
 </html>

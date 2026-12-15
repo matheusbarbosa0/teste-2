@@ -80,5 +80,18 @@
     </div>
   </footer>
 
+  <script>
+  let interagiu = false;
+  function registrarInteracao() {
+    if (interagiu) return;
+    interagiu = true;
+    gtag('event', 'primeira_interacao');
+  }
+  ['click', 'scroll', 'keydown', 'touchstart'].forEach(ev =>
+    window.addEventListener(ev, registrarInteracao, { once: true, passive: true })
+  );
+</script>
+
+
 </body>
 </html>

@@ -7,7 +7,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-T3B63WK85K');
+  gtag('config', 'G-T3B63WK85K', { send_page_view: false });
 </script>
 
   <meta charset="UTF-8">
@@ -87,6 +87,40 @@
         </div>
 
     </section>
+
+    <script>
+  const banner = document.querySelector('.banner-container');
+  const botao  = document.querySelector('.banner-botao');
+
+  // Visualização do banner (conta 1 vez, quando 30% dele aparece na tela)
+  new IntersectionObserver((entries, obs) => {
+    if (entries[0].isIntersecting) {
+      gtag('event', 'banner_view', { banner_name: 'banner_engenharia' });
+      obs.disconnect();
+    }
+  }, { threshold: 0.3 }).observe(banner);
+
+  // Clique no botão "conheça o curso"
+  botao.addEventListener('click', () => {
+    gtag('event', 'banner_click', {
+      banner_name: 'banner_engenharia',
+      transport_type: 'beacon'
+    });
+  });
+</script>
+
+
+<script>
+  let interagiu = false;
+  function registrarInteracao() {
+    if (interagiu) return;
+    interagiu = true;
+    gtag('event', 'primeira_interacao');
+  }
+  ['click', 'scroll', 'keydown', 'touchstart'].forEach(ev =>
+    window.addEventListener(ev, registrarInteracao, { once: true, passive: true })
+  );
+</script>
 
 </body>
 
